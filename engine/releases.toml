@@ -1,5 +1,5 @@
 format = 1
-generated = "2026-12-03T15:12:46.842467193Z"
+generated = "2026-12-03T19:38:30.894717913Z"
 
 [[release]]
 version = "0.1.1"
@@ -67,6 +67,74 @@ untrusted comment: signature from the Voxear release key
 RUT0M4S4TMslS2iDzC33bX87/yRQ9xyvHaBT5ZmIZcKLmkPuWzCwt4eEShD1hFcthc2OoDtjLMNhEdz3D8EB1wqGqmpNuQ1E6Ag=
 trusted comment: timestamp:1794841677\tfile:voxear-0.1.1-manual.tar.zst\tversion:0.1.1
 uNpC51e9K4uFT6w9WHZvOQ2RIpXn3vpdB5z8dPZ3cjll6PPgKO4WjWTaCnBPNaEGBMp7qDbTu86piqvEYFkyCQ==
+"""
+
+[[release]]
+version = "0.1.1-nightly.20261203.3"
+channel = "nightly"
+published = "2026-12-03T19:38:29.95194183Z"
+
+[[release.download]]
+platform = "linux-x86_64"
+url = "https://github.com/CookieJarTools/VoxearReleases/releases/download/engine-v0.1.1-nightly.20261203.3/voxear-0.1.1-nightly.20261203.3-linux-x86_64.tar.zst"
+size = 162710238
+sha256 = "393b30d787556562555cf6df0bb0868cdc52b7585dc7404f751e83d117ec264d"
+signature = """
+untrusted comment: signature from the Voxear release key
+RUT0M4S4TMslS/FiT2W39ox8u+o2a/mNOZ2LTEjYSXwQAdUMR1UjuoRs0HpIOXcgDFo5SzWBYFOKdw/Hor/+7HbGe2kkD6Cq7QQ=
+trusted comment: timestamp:1796326709\tfile:voxear-0.1.1-nightly.20261203.3-linux-x86_64.tar.zst\tversion:0.1.1-nightly.20261203.3
+Mz6EZ6PlevAkngzt9pZ6JlkFKVwO7rLqPxHO8fYbSwHj7o/nlXFlZvdQJ9TjY+4OsK1Sv/qtiwXbb81gv5C4Dg==
+"""
+
+[[release.download.module]]
+name = "server"
+title = "Dedicated Server"
+url = "https://github.com/CookieJarTools/VoxearReleases/releases/download/engine-v0.1.1-nightly.20261203.3/voxear-0.1.1-nightly.20261203.3-linux-x86_64-server.tar.zst"
+size = 24110590
+sha256 = "14b0c01b05b3fffbe20dddd3b9341aed2198dfa82c3b07dc9a274f2f0bae21de"
+signature = """
+untrusted comment: signature from the Voxear release key
+RUT0M4S4TMslS9Wt4CfibafzsQNUu3OLzq+khCpzAUrsoziVmQMYtqPxkwS0hAXRZgMnbKY34cp4cJR50c5HX4ydk7dPIJLYBgI=
+trusted comment: timestamp:1796326710\tfile:voxear-0.1.1-nightly.20261203.3-linux-x86_64-server.tar.zst\tversion:0.1.1-nightly.20261203.3
+2HkqXfrx8V9GasE9kjZsuMXVOXRjgh0JBpWLPSi1HfTluI6c3oXye5c+CB0QM30rfQ2DX6I+uiho8YsCV5jcAw==
+"""
+
+[[release.download]]
+platform = "windows-x86_64"
+url = "https://github.com/CookieJarTools/VoxearReleases/releases/download/engine-v0.1.1-nightly.20261203.3/voxear-0.1.1-nightly.20261203.3-windows-x86_64.tar.zst"
+size = 71426484
+sha256 = "f4f8e97ffb850162f2fe8d7d109a6d54d223265a2052fd232ae2f7ba5d40aa23"
+signature = """
+untrusted comment: signature from the Voxear release key
+RUT0M4S4TMslS2QNu0pgSbm2VNOCRyx1cXIVnlZL1gaegL4cmX83QyXIjKJ087lgz6OfZumCDUGCWkXT2BaH2QkPkjOkhHqs0g0=
+trusted comment: timestamp:1796326710\tfile:voxear-0.1.1-nightly.20261203.3-windows-x86_64.tar.zst\tversion:0.1.1-nightly.20261203.3
+IjeN7KzEnSoUsvUHqSGHdbaimquTzpDSBrwDR6Mup/mwVhEV7Umi075Gj7MkCj+8Hjn1HaWFZCoLV+pB8su6DA==
+"""
+
+[[release.download.module]]
+name = "server"
+title = "Dedicated Server"
+url = "https://github.com/CookieJarTools/VoxearReleases/releases/download/engine-v0.1.1-nightly.20261203.3/voxear-0.1.1-nightly.20261203.3-windows-x86_64-server.tar.zst"
+size = 22284559
+sha256 = "01b26f4f586c31240d3d2f709d95c6a3104c5afd4547b5b622a99f025f0c7ca8"
+signature = """
+untrusted comment: signature from the Voxear release key
+RUT0M4S4TMslS0Lj5DkGmtJofxmLecFXsLfEOAUUU327VuYgRFUuqdwOQ/6CvCsXJxQ3exKvxDulrdj9k8R7dpmacf0Q+D6Hlws=
+trusted comment: timestamp:1796326710\tfile:voxear-0.1.1-nightly.20261203.3-windows-x86_64-server.tar.zst\tversion:0.1.1-nightly.20261203.3
+wG3f51+CiOV3C8C2JceYdRKQMLcGY5ar159ayJwGw8ivWs96E9A2d1Vj0B4hYqGdPMEPvbFPOFyw6EZci30yDg==
+"""
+
+[[release.module]]
+name = "manual"
+title = "Voxear Manual"
+url = "https://github.com/CookieJarTools/VoxearReleases/releases/download/engine-v0.1.1-nightly.20261203.3/voxear-0.1.1-nightly.20261203.3-manual.tar.zst"
+size = 548573
+sha256 = "8afe4f3410439f3ed2c7dc9638b953dd623d63e65601d34333672b2a6ebb97bb"
+signature = """
+untrusted comment: signature from the Voxear release key
+RUT0M4S4TMslSzIUIR8O/rXLt3dqJdka+o9IeOU2Pi/vL6076svkXOZPLkVe8fzdazGUI3iqhZFHPK3CpEo3gCxEKf+x+RxsZQ4=
+trusted comment: timestamp:1796326710\tfile:voxear-0.1.1-nightly.20261203.3-manual.tar.zst\tversion:0.1.1-nightly.20261203.3
+nI/WGV39vvSnvmgkVj1RKDXH/vmwYY8Oc5fdOeEFVXLE/6snpBjSaDoNC5zwARB/qv5Kk2WaaSgFT8PNC6GABw==
 """
 
 [[release]]
